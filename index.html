@@ -120,10 +120,10 @@ const NO_GOPAY = "083843066892";
 const QRIS_IMG = "qris.png"; // upload qris.png
 
 const packages = {
-  tiktok:[{qty:1000,price:10000}],
-  instagram:[{qty:1000,price:12000}],
-  youtube:[{qty:500,price:15000}],
-  discord:[{qty:1000,price:1}]
+  tiktok:[{qty:1000,price:5000}],
+  instagram:[{qty:1000,price:5000}],
+  youtube:[{qty:500,price:5000}],
+  discord:[{qty:1000,price:5000}]
 };
 
 function updateSaldo(){
@@ -176,8 +176,8 @@ depositBtn.onclick = ()=>{
 document.querySelectorAll(".pay-btn").forEach(btn=>{
   btn.onclick = ()=>{
     const nominal = Number(depositAmount.value);
-    if(!nominal || nominal < 1){
-      alert("Minimal deposit Rp1");
+    if(!nominal || nominal < 1000){
+      alert("Minimal deposit Rp1.000");
       return;
     }
 
